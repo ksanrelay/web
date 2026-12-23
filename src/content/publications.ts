@@ -20,13 +20,15 @@ export type ReleaseType = 'Model' | 'Dataset' | 'Library' | 'Tool' | 'Infrastruc
 
 export interface Release {
   name: string
-  /** One line. */
+  /** One to three sentences. */
   description: string
   type: ReleaseType
   /** Version tag or ISO release date. */
   version?: string
   /** ISO date of the latest release, used for ordering. */
   date: string
+  /** Project page or live demo. */
+  website?: string
   repository: string
   docs?: string
   license?: string

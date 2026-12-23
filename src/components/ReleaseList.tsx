@@ -27,6 +27,7 @@ export default function ReleaseList({ items, empty, emptyAction }: ReleaseListPr
             <h3 className="entry__title mono">{r.name}</h3>
             <p className="entry__text">{r.description}</p>
             <p className="entry__links">
+              {r.website && <ExternalLink href={r.website}>Website<span className="sr-only"> for {r.name}</span></ExternalLink>}
               <ExternalLink href={r.repository}>Repository<span className="sr-only"> for {r.name}</span></ExternalLink>
               {r.docs && <ExternalLink href={r.docs}>Documentation<span className="sr-only"> for {r.name}</span></ExternalLink>}
             </p>
