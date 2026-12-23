@@ -36,7 +36,20 @@ export interface Release {
 
 export const PUBLICATIONS: Publication[] = []
 
-export const RELEASES: Release[] = []
+export const RELEASES: Release[] = [
+  {
+    name: 'Fractal',
+    description:
+      'A laboratory for nonlinear dynamics. Explore strange attractors, bifurcations, Lyapunov exponents and fractal dimensions in the browser, or repeat an experiment from the command line. All computation runs on your own machine.',
+    type: 'Tool',
+    version: 'v0.2.0',
+    date: '2026-12-23',
+    website: 'https://fractal.ksanrelay.in',
+    repository: 'https://github.com/ksanrelay/fractal',
+    docs: 'https://github.com/ksanrelay/fractal/blob/main/docs/language.md',
+    license: 'MIT',
+  },
+]
 
 const byDateDesc = <T extends { date: string }>(a: T, b: T) => b.date.localeCompare(a.date)
 
